@@ -87,13 +87,13 @@ class LinkedQueue:
             prev = node
             node = node.next
         return False
-ll = LinkedQueue()
-ll.enqueue(10)
-ll.enqueue(11)
-print(ll.size())
-print(ll.to_list())
-ll.dequeue()
-ll.dequeue()
-ll.dequeue()
-print(ll.size())
-print(ll.to_list())
+# ll = LinkedQueue()
+# ll.enqueue(10)
+# ll.enqueue(11)
+# print(ll.size())
+# print(ll.to_list())
+# ll.dequeue()
+# ll.dequeue()
+# ll.dequeue()
+# print(ll.size())
+# print(ll.to_list())
